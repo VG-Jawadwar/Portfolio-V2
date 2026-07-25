@@ -2,9 +2,9 @@
 
 <div align="center">
 
-![Portfolio Banner](https://img.shields.io/badge/STUDIO.DEV-Portfolio%20V2-6366f1?style=for-the-badge&logo=codefactor&logoColor=white)
+![Portfolio Banner](https://img.shields.io/badge/Vaibhav's%20Portfolio-V2-6366f1?style=for-the-badge&logo=codefactor&logoColor=white)
 ![Version](https://img.shields.io/badge/version-2.0.0-7c3aed?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-10b981?style=for-the-badge)
+![License](https://img.shields.io/badge/license-Apache%202.0-10b981?style=for-the-badge)
 
 <p align="center">
   <b>An ultra-modern, glassmorphic, interactive personal portfolio website showcasing software development expertise, engineering projects, experience timeline, and academic journey.</b>
@@ -49,9 +49,9 @@ This Website is a state-of-the-art developer portfolio designed to offer an imme
 
 ### 5. 🎓 Academic Journey
 * Visual timeline tracking educational progression:
-  * **BE in Information Technology** — Pimpri Chichawad College of Engineering and Research, Ravet, Pune. *(2025 – Present)*
+  * **BE in Information Technology** — Pimpri Chinchwad College of Engineering and Research, Ravet, Pune. *(2025 – Present)*
   * **Diploma in Computer Engineering** — Gramin Technical and Management Campus, Vishnupuri, Nanded. *(2022 – 2025 | 89.71%)*
-  * **High School Education** — SSC Board *(Completed with First Class)*
+  * **High School Education** — (MSBSHSE) SSC Board *(Completed with First Class)*
 
 ### 6. 📱 Unique Mobile Navigation Menu
 * Floating glassmorphic mobile drawer overlay (`backdrop-blur-3xl`) with icon-driven quick navigation links.
@@ -88,8 +88,6 @@ Portfolio New Version/
     ├── Growintern Certificate.png
     ├── HydroSense.png
     ├── Internship Completion Certificate.pdf
-    ├── commerce_mockup.png
-    └── dashboard_mockup.png
 ```
 
 ---
@@ -118,12 +116,12 @@ To run this portfolio locally on your machine:
 
 * **Developer**: Vaibhav Jawadwar
 * **Email**: [vaibhavjawadwar5@gmail.com](mailto:vaibhavjawadwar5@gmail.com)
-* **LinkedIn**: [linkedin.com/in/vaibhav-jawadwar-64b58b30b](https://www.linkedin.com/in/vaibhav-jawadwar-64b58b30b)
+* **LinkedIn**: [linkedin.com/in/vaibhav-jawadwar](https://www.linkedin.com/in/vaibhav-jawadwar)
 * **GitHub**: [github.com/VG-Jawadwar](https://github.com/VG-Jawadwar)
-* **Location**: Nanded, Maharashtra, India
+* **Location**: Pimpri Chinchwad, Pune, Maharashtra, India
 
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by Vaibhav Jawadwar — © 2026 Studio.dev</sub>
+  <sub>Built with ❤️ by Vaibhav Jawadwar — © 2026 Vaibhav Jawadwar.</sub>
 </div>
