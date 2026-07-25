@@ -37,6 +37,9 @@ html.dark {
 
 html {
   scroll-behavior: smooth;
+  overflow-y: scroll !important;
+  /* scrollbar-width: thin;
+  scrollbar-color: #6366f1 var(--glass-inset-bg); */
   transition: background-color 0.4s ease;
 }
 
@@ -694,33 +697,35 @@ html.dark .dark-glass-inset {
 
 /* ================= WEBKIT GLASSMORPHISM SCROLLBAR ================= */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 8px !important;
+  height: 8px !important;
+  display: block !important;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--glass-inset-bg);
-  border-radius: 9999px;
+  background: var(--glass-inset-bg) !important;
+  border-radius: 9999px !important;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.4), rgba(124, 58, 237, 0.4));
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 9999px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  transition: all 0.3s ease;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.4), rgba(124, 58, 237, 0.4)) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s ease !important;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.75), rgba(124, 58, 237, 0.75));
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  box-shadow: 0 0 15px rgba(99, 102, 241, 0.4);
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.75), rgba(124, 58, 237, 0.75)) !important;
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.4) !important;
 }
 
 ::-webkit-scrollbar-corner {
-  background: transparent;
+  background: transparent !important;
 }
 
 /* Mobile Active Nav Link */
