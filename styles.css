@@ -743,3 +743,34 @@ html.dark .dark-glass-inset {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* ================= MOBILE DEVICE FORCE OVERRIDES (Desktop Site Mode Fix) ================= */
+html.is-mobile-device .hidden.md\:flex,
+html.is-mobile-device .hidden.md\:block {
+  display: none !important;
+}
+
+html.is-mobile-device .md\:hidden {
+  display: flex !important;
+}
+
+html.is-mobile-device #experience-sticky-container {
+  display: none !important;
+}
+
+html.is-mobile-device #experience-mobile-container {
+  display: flex !important;
+}
+
+html.is-mobile-device #mobile-menu-btn {
+  display: flex !important;
+}
+
+#mobile-menu-overlay {
+  width: 280px !important;
+  max-width: calc(100vw - 2rem) !important;
+}
+
+.mobile-nav-link {
+  padding-right: 4.5rem !important;
+}

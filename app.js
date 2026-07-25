@@ -18,6 +18,21 @@ function toggleTheme() {
 // Call theme init immediately to prevent page flash
 initTheme();
 
+// ================= MOBILE DEVICE DETECTION (DESKTOP SITE FIX) =================
+function isMobileUser() {
+  const mobileRegex = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini|Mobi|Tablet/i;
+  const isMobileUA = mobileRegex.test(navigator.userAgent || navigator.vendor || window.opera);
+  const hasTouchScreen = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0) || (navigator.msMaxTouchPoints > 0);
+  const isCoarsePointer = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+  const isIPadDesktop = /Macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 0;
+
+  return isMobileUA || isIPadDesktop || (hasTouchScreen && isCoarsePointer);
+}
+
+if (isMobileUser()) {
+  document.documentElement.classList.add("is-mobile-device");
+}
+
 // ================= PRELOADER LOGIC =================
 const diagnosticMessages = [
   "CONNECTING TO SECURE CLIENT PORTAL...",
@@ -774,9 +789,9 @@ let isExperienceActive = false;
 let experienceAnimFrameId = null;
 let virtualScrollY = 0;
 
-// Listen to wheel event and hijack it when experience section is active
+// Listen to wheel event and hijack it when experience section is active (DESKTOP ONLY)
 window.addEventListener("wheel", (e) => {
-  if (isExperienceActive && window.innerWidth >= 768) {
+  if (isExperienceActive && !isMobileUser() && window.innerWidth >= 768) {
     e.preventDefault();
     const scrollSpeed = 0.85; // smooth scrolling
     const numSlides = document.querySelectorAll('.experience-content').length;
@@ -794,7 +809,7 @@ function initExperienceEngine() {
       if (entry.isIntersecting) {
         isExperienceActive = true;
         virtualScrollY = 0; // Reset scroll position on enter
-        if (window.innerWidth >= 768) {
+        if (!isMobileUser() && window.innerWidth >= 768) {
           document.body.style.overflow = "hidden"; // Hide body scrollbars on desktop
           const footer = document.getElementById("footer");
           if (footer) footer.classList.add("fixed-footer");
@@ -843,7 +858,7 @@ function updateExperienceFrame() {
   let scrollOffset = 0;
   let totalHeight = 0;
   const numSlides = document.querySelectorAll('.experience-content').length;
-  if (window.innerWidth >= 768) {
+  if (!isMobileUser() && window.innerWidth >= 768) {
     scrollOffset = virtualScrollY;
     totalHeight = Math.max(window.innerHeight, (numSlides - 1) * window.innerHeight);
   } else {
@@ -857,7 +872,7 @@ function updateExperienceFrame() {
   // Render tracker node on desktop/tablet
   const trackerNode = document.getElementById("experience-tracker-node");
   const trackLine = document.getElementById("experience-scroll-track");
-  if (trackerNode && trackLine && window.innerWidth >= 768) {
+  if (trackerNode && trackLine && !isMobileUser() && window.innerWidth >= 768) {
     const trackHeight = trackLine.getBoundingClientRect().height;
     // Map total scroll progress (0 to 1) to the track line's height, subtracting the circle height (32px) to keep it within bounds
     const maxTravel = Math.max(0, trackHeight - 32);
@@ -866,7 +881,7 @@ function updateExperienceFrame() {
   }
 
   // Handle Desktop sticky scroll animations
-  if (window.innerWidth >= 768) {
+  if (!isMobileUser() && window.innerWidth >= 768) {
     for (let i = 0; i < numSlides; i++) {
       const slideContent = document.querySelector(`.experience-content[data-index="${i}"]`);
       const slideMedia = document.querySelector(`.experience-media[data-index="${i}"]`);
