@@ -10,7 +10,7 @@
   <b>An ultra-modern, glassmorphic, interactive personal portfolio website showcasing software development expertise, engineering projects, experience timeline, and academic journey.</b>
 </p>
 
-[🌐 View Live Portfolio](https://github.com/VG-Jawadwar/Portfolio-V2) • 
+[🌐 View Live Portfolio](https://vaibhavjawadwar.vercel.app) • 
 [📄 Download Resume](https://drive.google.com/uc?export=download&id=1EmPjEUCR0P6AtE-Lq6k2nMcLtOkikdHf) • 
 [📬 Contact Me](mailto:vaibhavjawadwar5@gmail.com)
 
