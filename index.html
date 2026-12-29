@@ -139,7 +139,7 @@
         onclick="navigateTo('skills')">Sphere</button>
       <button
         class="nav-link text-on-surface-variant hover:text-primary transition-colors px-4 py-1.5 rounded-lg active:scale-95"
-        onclick="navigateTo('experience')">Experience</button>
+        onclick="navigateTo('experience')">Internships</button>
       <button
         class="nav-link text-on-surface-variant hover:text-primary transition-colors px-4 py-1.5 rounded-lg active:scale-95"
         onclick="navigateTo('education')">Education</button>
@@ -244,7 +244,7 @@
         class="mobile-nav-link flex items-center gap-3 text-on-surface-variant hover:text-primary transition-all px-4 py-3 rounded-xl dynamic-glass-inset text-left text-base"
         onclick="navigateToMobile('experience')">
         <span class="material-symbols-outlined text-primary text-xl">work_history</span>
-        <span>Experience</span>
+        <span>Internships</span>
       </button>
       <button
         class="mobile-nav-link flex items-center gap-3 text-on-surface-variant hover:text-primary transition-all px-4 py-3 rounded-xl dynamic-glass-inset text-left text-base"
@@ -300,13 +300,10 @@
             Vaibhav Jawadwar
           </h1>
           <p class="text-md md:text-md font-body text-on-surface-variant tracking-wide font-medium leading-relaxed">
-            With over 6 months of hands-on experience in software development, I specialize in creating Android and
-            desktop-based applications using Java and Flutter. Backed by a diploma in Computer Engineering, I have
-            successfully designed and deployed multiple projects focused on clean UI/UX and intuitive functionality. I
-            am
-            passionate about building efficient, user-centric solutions and constantly aim to improve system
-            performance,
-            scalability, and real-world impact through thoughtful development practices.
+            Information Technology engineering undergraduate with hands-on internship experience across AWS cloud
+            networking, Flutter mobile development, and Java application engineering. Proven ability to own end-to-end
+            systems—from cloud infrastructure and REST APIs to responsive user interfaces—seeking a Software Engineering
+            Opportunities to build scalable, reliable, and user-centric applications.
           </p>
         </div>
       </div>
@@ -323,26 +320,65 @@
 
       <!-- Dimensional Grid Layout (Bento-style) -->
       <div class="grid grid-cols-1 md:grid-cols-12 gap-8 auto-rows-[300px]">
-        <!-- Project 1 (Large spans 8 cols) -->
+        <!-- Project 1 (Latest Featured - Spans 8 cols, 2 rows) -->
         <article
           class="md:col-span-8 row-span-2 dynamic-glass rounded-xl overflow-hidden relative group cursor-pointer flex flex-col">
-          <div class="h-2/3 w-full relative overflow-hidden bg-white/10 p-4 border-b border-white/20">
+          <div class="h-[58%] w-full relative overflow-hidden bg-white/10 p-4 border-b border-white/20">
             <div class="w-full h-full bg-cover bg-center rounded-lg dynamic-glass-inset"
-              style="background-image: url('assets/HydroSense.png')"></div>
+              style="background-image: url('assets/SmartAttendance.jpg')"></div>
           </div>
-          <div class="p-8 flex-grow flex flex-col justify-between">
+          <div class="p-6 lg:p-7 flex-grow flex flex-col justify-between">
             <div>
-              <h2 class="text-3xl font-headline font-semibold text-on-surface mb-2">HydroSense</h2>
-              <p class="text-on-surface-variant text-sm">Flutter-based IoT water quality monitoring app with real-time
-                Firebase integration for TDS, pH, turbidity, and temperature visualization.</p>
+              <h2 class="text-2xl lg:text-3xl font-headline font-semibold text-on-surface mb-2">inClass : AI-Powered
+                Smart Attendance System</h2>
+              <p class="text-on-surface-variant text-sm leading-relaxed">Flutter &amp; FastAPI attendance platform using
+                InsightFace recognition, GPS geofencing, and device binding, paired with a read-only Groq LLM + n8n AI
+                assistant and automated month-end Google Sheets &amp; defaulter reports.</p>
             </div>
-            <div class="flex gap-3 mt-4">
+            <div class="flex gap-2 mt-4 flex-wrap">
               <span
                 class="px-3 py-1 text-xs font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">Flutter</span>
               <span
-                class="px-3 py-1 text-xs font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">Firebase</span>
+                class="px-3 py-1 text-xs font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">FastAPI</span>
               <span
-                class="px-3 py-1 text-xs font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">Dart</span>
+                class="px-3 py-1 text-xs font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">InsightFace</span>
+              <span
+                class="px-3 py-1 text-xs font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">MongoDB
+                Atlas</span>
+              <span
+                class="px-3 py-1 text-xs font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">n8n</span>
+              <span
+                class="px-3 py-1 text-xs font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">Groq
+                LLM</span>
+            </div>
+          </div>
+          <div
+            class="absolute top-6 right-6 dynamic-glass w-12 h-12 rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+            <span class="material-symbols-outlined text-xl"
+              onclick="window.open('https://github.com/VG-Jawadwar/inClass-Smart-Attendance-System')">arrow_outward</span>
+          </div>
+        </article>
+
+        <!-- Project 2 (Spans 4 cols, 2 rows) -->
+        <article
+          class="md:col-span-4 row-span-2 dynamic-glass rounded-xl overflow-hidden relative group cursor-pointer flex flex-col">
+          <div class="h-[55%] w-full relative overflow-hidden bg-white/10 p-4 border-b border-white/20">
+            <div class="w-full h-full bg-cover bg-center rounded-lg dynamic-glass-inset"
+              style="background-image: url('assets/HydroSense.png')"></div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between">
+            <div>
+              <h2 class="text-2xl font-headline font-semibold text-on-surface mb-2">HydroSense</h2>
+              <p class="text-on-surface-variant text-xs leading-relaxed">Flutter-based IoT water quality monitoring app
+                with real-time Firebase integration for TDS, pH, turbidity, and temperature visualization.</p>
+            </div>
+            <div class="flex gap-2 mt-4 flex-wrap">
+              <span
+                class="px-2.5 py-1 text-[11px] font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">Flutter</span>
+              <span
+                class="px-2.5 py-1 text-[11px] font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">Firebase</span>
+              <span
+                class="px-2.5 py-1 text-[11px] font-medium text-primary bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 backdrop-blur-sm rounded-full">Dart</span>
             </div>
           </div>
           <div
@@ -352,9 +388,9 @@
           </div>
         </article>
 
-        <!-- Project 2 (Spans 4 cols) -->
+        <!-- Project 3 (Spans 6 cols) -->
         <article
-          class="md:col-span-4 row-span-1 dynamic-glass rounded-xl p-6 relative group cursor-pointer flex flex-col justify-between">
+          class="md:col-span-6 row-span-1 dynamic-glass rounded-xl p-6 relative group cursor-pointer flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 dynamic-glass-inset rounded-xl flex items-center justify-center text-tertiary mb-6">
               <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1">cloud</span>
@@ -377,9 +413,9 @@
           </div>
         </article>
 
-        <!-- Project 3 (Spans 4 cols) -->
+        <!-- Project 4 (Spans 6 cols) -->
         <article
-          class="md:col-span-4 row-span-1 dynamic-glass rounded-xl p-6 relative group cursor-pointer flex flex-col justify-between">
+          class="md:col-span-6 row-span-1 dynamic-glass rounded-xl p-6 relative group cursor-pointer flex flex-col justify-between">
           <div>
             <div class="w-12 h-12 dynamic-glass-inset rounded-xl flex items-center justify-center text-primary mb-6">
               <span class="material-symbols-outlined text-2xl"
@@ -574,7 +610,71 @@
           </div>
         </div>
 
-        <!-- Skill 4: Wide Cell (Firebase Cloud & Realtime Data) -->
+        <!-- Skill 4: Standard Raised (FastAPI & Python APIs) -->
+        <div
+          class="skill-card lang-skill frameworks-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
+          <span
+            class="material-symbols-outlined text-3xl text-tertiary mb-4 group-hover:scale-110 transition-transform duration-300"
+            style="font-variation-settings: 'FILL' 0">bolt</span>
+          <div>
+            <h3
+              class="text-xl font-headline font-semibold text-on-surface mb-1 group-hover:text-tertiary transition-colors">
+              FastAPI &amp; Python</h3>
+            <p class="text-on-surface-variant text-xs">High-performance Python REST APIs, role-based access, server-side
+              filtering &amp; algorithmic scripting.</p>
+          </div>
+        </div>
+
+        <!-- Skill 5: Wide Cell (AI, Computer Vision & LLMs) -->
+        <div
+          class="skill-card frameworks-skill tools-skill md:col-span-2 rounded-2xl dynamic-glass p-6 flex items-center justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
+          <div>
+            <span
+              class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-primary/10 text-primary mb-2 inline-block">AI
+              &amp; Vision</span>
+            <h3
+              class="text-xl font-headline font-semibold text-on-surface mb-1 group-hover:text-primary transition-colors">
+              InsightFace &amp; Groq LLM</h3>
+            <p class="text-on-surface-variant text-sm">Facial recognition biometrics, conversational AI querying via
+              Groq LLM API, and anti-spoof attendance verification.</p>
+          </div>
+          <div
+            class="w-16 h-16 rounded-full dynamic-glass-inset flex items-center justify-center text-primary flex-shrink-0 ml-4 group-hover:scale-110 transition-transform duration-300">
+            <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 0">face</span>
+          </div>
+        </div>
+
+        <!-- Skill 6: Standard Raised (MongoDB Atlas) -->
+        <div
+          class="skill-card db-cloud-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
+          <span
+            class="material-symbols-outlined text-3xl text-tertiary mb-4 group-hover:scale-110 transition-transform duration-300"
+            style="font-variation-settings: 'FILL' 0">dns</span>
+          <div>
+            <h3
+              class="text-xl font-headline font-semibold text-on-surface mb-1 group-hover:text-tertiary transition-colors">
+              MongoDB Atlas</h3>
+            <p class="text-on-surface-variant text-xs">Cloud NoSQL modeling, read-only AI query roles &amp; session-level
+              deduplication.</p>
+          </div>
+        </div>
+
+        <!-- Skill 7: Standard Raised (n8n Workflow Automation) -->
+        <div
+          class="skill-card tools-skill frameworks-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
+          <span
+            class="material-symbols-outlined text-3xl text-primary mb-4 group-hover:scale-110 transition-transform duration-300"
+            style="font-variation-settings: 'FILL' 0">account_tree</span>
+          <div>
+            <h3
+              class="text-xl font-headline font-semibold text-on-surface mb-1 group-hover:text-primary transition-colors">
+              n8n Automation</h3>
+            <p class="text-on-surface-variant text-xs">Webhook orchestration, AI query pipelines &amp; automated Google
+              Sheets email reporting.</p>
+          </div>
+        </div>
+
+        <!-- Skill 8: Wide Cell (Firebase Cloud & Realtime Data) -->
         <div
           class="skill-card db-cloud-skill frameworks-skill md:col-span-2 rounded-2xl dynamic-glass p-6 flex items-center justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
           <div>
@@ -593,7 +693,7 @@
           </div>
         </div>
 
-        <!-- Skill 5: Standard Raised (MySQL & Database Design) -->
+        <!-- Skill 9: Standard Raised (MySQL & Database Design) -->
         <div
           class="skill-card db-cloud-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
           <span
@@ -608,7 +708,22 @@
           </div>
         </div>
 
-        <!-- Skill 6: Wide Cell (IoT & Hardware Alert Systems) -->
+        <!-- Skill 10: Standard Raised (Docker Containerization) -->
+        <div
+          class="skill-card tools-skill db-cloud-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
+          <span
+            class="material-symbols-outlined text-3xl text-primary mb-4 group-hover:scale-110 transition-transform duration-300"
+            style="font-variation-settings: 'FILL' 0">inventory_2</span>
+          <div>
+            <h3
+              class="text-xl font-headline font-semibold text-on-surface mb-1 group-hover:text-primary transition-colors">
+              Docker Containerization</h3>
+            <p class="text-on-surface-variant text-xs">Environment isolation, Dockerfiles, containerized microservices &
+              deployment efficiency.</p>
+          </div>
+        </div>
+
+        <!-- Skill 11: Wide Cell (IoT & Hardware Alert Systems) -->
         <div
           class="skill-card tools-skill frameworks-skill md:col-span-2 rounded-2xl dynamic-glass p-6 flex items-center justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
           <div>
@@ -629,22 +744,7 @@
           </div>
         </div>
 
-        <!-- Skill 7: Standard Raised (Docker Containerization) -->
-        <div
-          class="skill-card tools-skill db-cloud-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
-          <span
-            class="material-symbols-outlined text-3xl text-primary mb-4 group-hover:scale-110 transition-transform duration-300"
-            style="font-variation-settings: 'FILL' 0">inventory_2</span>
-          <div>
-            <h3
-              class="text-xl font-headline font-semibold text-on-surface mb-1 group-hover:text-primary transition-colors">
-              Docker Containerization</h3>
-            <p class="text-on-surface-variant text-xs">Environment isolation, Dockerfiles, containerized microservices &
-              deployment efficiency.</p>
-          </div>
-        </div>
-
-        <!-- Skill 8: Standard Raised (Tools, IDEs & Version Control) -->
+        <!-- Skill 12: Standard Raised (Tools, IDEs & Version Control) -->
         <div
           class="skill-card tools-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
           <span
@@ -659,25 +759,25 @@
           </div>
         </div>
 
-        <!-- Skill 9: Standard Raised (Python Foundational) -->
+        <!-- Skill 13: Standard Raised (GPS Geofencing & Device Security) -->
         <div
-          class="skill-card lang-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
+          class="skill-card frameworks-skill tools-skill rounded-2xl dynamic-glass p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300 cursor-pointer group">
           <span
             class="material-symbols-outlined text-3xl text-primary mb-4 group-hover:scale-110 transition-transform duration-300"
-            style="font-variation-settings: 'FILL' 0">terminal</span>
+            style="font-variation-settings: 'FILL' 0">location_on</span>
           <div>
             <h3
               class="text-xl font-headline font-semibold text-on-surface mb-1 group-hover:text-primary transition-colors">
-              Python (Foundational)</h3>
-            <p class="text-on-surface-variant text-xs">Algorithmic scripting, data logic, and foundational programming.
-            </p>
+              GPS Geofencing &amp; Security</h3>
+            <p class="text-on-surface-variant text-xs">Campus geofence validation, device binding, role-based controls
+              &amp; audit logging.</p>
           </div>
         </div>
 
       </div>
     </section>
 
-    <!-- === SCREEN 5: EXPERIENCE TIMELINE === -->
+    <!-- === SCREEN 5: INTERNSHIPS TIMELINE === -->
     <section id="experience-section" class="viewport-section hidden relative w-full overflow-visible">
 
       <!-- Desktop & Tablet Sticky Container -->
@@ -688,13 +788,39 @@
         <div id="experience-media-placeholder" class="w-[45%] h-[78%] relative flex items-center justify-center p-12">
           <div class="absolute inset-0 w-full h-full flex items-center justify-center p-12 overflow-hidden">
 
-            <!-- Slide 0 Media -->
+            <!-- Slide 0 Media: EWB Edutech Private Limited -->
             <div
               class="experience-media absolute inset-0 w-full h-full flex flex-col items-center justify-center p-8 opacity-0 pointer-events-none"
               data-index="0">
               <!-- Company Logo -->
               <div
                 class="experience-logo w-16 h-16 rounded-xl dynamic-glass flex items-center justify-center mb-6 text-primary border border-white/20">
+                <span class="material-symbols-outlined text-3xl">cloud</span>
+              </div>
+              <!-- Company Image -->
+              <div
+                class="w-full max-w-sm aspect-[16/10] rounded-xl dynamic-glass-inset border border-white/10 flex items-center justify-center mb-6 relative overflow-hidden">
+                <img src="assets/EWB_Certificate.png" alt="EWB Edutech AWS Internship Certificate"
+                  class="w-full h-full object-contain relative z-10">
+              </div>
+              <!-- Company Video -->
+              <div
+                class="w-full max-w-sm aspect-[16/10] rounded-xl dynamic-glass-inset border border-white/10 flex flex-col items-center justify-center relative overflow-hidden p-4 text-center">
+                <div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-tertiary/5"></div>
+                <span class="material-symbols-outlined text-3xl text-on-surface-variant/40 mb-1">videocam_off</span>
+                <span class="text-xs font-headline font-semibold text-on-surface-variant/70 tracking-wide">Video Coming
+                  Soon</span>
+                <span class="text-[10px] text-on-surface-variant/40 font-mono mt-0.5">Will be uploaded soon</span>
+              </div>
+            </div>
+
+            <!-- Slide 1 Media: Dream Webies Pvt. Ltd -->
+            <div
+              class="experience-media absolute inset-0 w-full h-full flex flex-col items-center justify-center p-8 opacity-0 pointer-events-none"
+              data-index="1">
+              <!-- Company Logo -->
+              <div
+                class="experience-logo w-16 h-16 rounded-xl dynamic-glass flex items-center justify-center mb-6 text-tertiary border border-white/20">
                 <span class="material-symbols-outlined text-3xl">business</span>
               </div>
               <!-- Company Image -->
@@ -714,13 +840,13 @@
               </div>
             </div>
 
-            <!-- Slide 1 Media -->
+            <!-- Slide 2 Media: GrowIntern -->
             <div
               class="experience-media absolute inset-0 w-full h-full flex flex-col items-center justify-center p-8 opacity-0 pointer-events-none"
-              data-index="1">
+              data-index="2">
               <!-- Company Logo -->
               <div
-                class="experience-logo w-16 h-16 rounded-xl dynamic-glass flex items-center justify-center mb-6 text-tertiary border border-white/20">
+                class="experience-logo w-16 h-16 rounded-xl dynamic-glass flex items-center justify-center mb-6 text-primary border border-white/20">
                 <span class="material-symbols-outlined text-3xl">public</span>
               </div>
               <!-- Company Image -->
@@ -737,73 +863,109 @@
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               </div>
-            </div>
 
-            <!-- Slide 2 Media -->
-            <!-- <div
-              class="experience-media absolute inset-0 w-full h-full flex flex-col items-center justify-center p-8 opacity-0 pointer-events-none"
-              data-index="2"> -->
-            <!-- Company Logo -->
-            <!-- <div
-                class="experience-logo w-16 h-16 rounded-xl dynamic-glass flex items-center justify-center mb-6 text-secondary border border-white/20">
-                <span class="material-symbols-outlined text-3xl">school</span>
-              </div> -->
-            <!-- Company Image -->
-            <!-- <div
-                class="w-full max-w-sm aspect-[16/10] rounded-xl dynamic-glass-inset border border-white/10 flex items-center justify-center mb-6 relative overflow-hidden">
-                <div class="absolute inset-0 bg-gradient-to-tr from-secondary/10 to-transparent"></div>
-                <span class="material-symbols-outlined text-3xl text-secondary/40">image</span>
-              </div> -->
-            <!-- Company Video -->
-            <!-- <div
-                class="w-full max-w-sm aspect-[16/10] rounded-xl dynamic-glass-inset border border-white/10 flex items-center justify-center relative overflow-hidden">
-                <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent"></div>
-                <span class="material-symbols-outlined text-3xl text-primary/40">play_circle</span>
-              </div>
-            </div> -->
+            </div>
 
           </div>
         </div>
 
         <!-- Right Side: Details / Text Content (55%) -->
-        <div class="w-[55%] h-[80%] relative overflow-hidden">
+        <div class="w-[55%] h-[78%] relative overflow-hidden">
           <div class="absolute inset-0 w-full h-full flex items-center justify-center">
 
-            <!-- Slide 0 Content -->
+            <!-- Slide 0 Content: EWB Edutech Private Limited -->
             <div
-              class="experience-content absolute inset-0 w-full h-full flex flex-col justify-center px-16 py-12 overflow-y-auto hide-scrollbar opacity-0 pointer-events-none"
+              class="experience-content absolute inset-0 w-full h-full flex flex-col justify-center px-12 lg:px-16 py-6 overflow-y-auto hide-scrollbar opacity-0 pointer-events-none"
               data-index="0">
               <span
-                class="experience-anim-el font-mono text-sm text-primary font-bold uppercase tracking-widest mb-2 block">Jun
+                class="experience-anim-el font-mono text-sm text-primary font-bold uppercase tracking-widest mb-1.5 block">Oct
+                2026</span>
+              <h2 class="experience-anim-el text-3xl lg:text-4xl font-headline font-bold text-on-surface mb-1.5">EWB
+                Edutech Private Limited</h2>
+              <h3 class="experience-anim-el text-lg lg:text-xl font-headline font-semibold text-primary mb-4">AWS
+                Developer Intern</h3>
+              <p class="experience-anim-el text-on-surface-variant text-sm lg:text-base mb-4 leading-relaxed max-w-xl">
+                Completed an AWS internship in <span class="font-mono text-on-surface">ap-south-1</span>, architecting
+                isolated multi-VPC cloud networks and securing private Linux compute infrastructure.
+              </p>
+              <div class="experience-anim-el space-y-2.5 mb-5 max-w-xl">
+                <div class="flex gap-3 items-start">
+                  <span class="material-symbols-outlined text-tertiary text-md mt-0.5">check_circle</span>
+                  <span class="text-on-surface-variant text-sm">Architected a multi-VPC network with non-overlapping
+                    IPv4 CIDRs, connecting private subnets via active VPC Peering and custom route tables.</span>
+                </div>
+                <div class="flex gap-3 items-start">
+                  <span class="material-symbols-outlined text-tertiary text-md mt-0.5">check_circle</span>
+                  <span class="text-on-surface-variant text-sm">Secured private Amazon Linux 2023 EC2 instances with
+                    least-privilege Security Groups and administered hosts via a Bastion Host using SSH
+                    ProxyJump.</span>
+                </div>
+                <div class="flex gap-3 items-start">
+                  <span class="material-symbols-outlined text-tertiary text-md mt-0.5">check_circle</span>
+                  <span class="text-on-surface-variant text-sm">Validated bidirectional connectivity with 0% packet
+                    loss, ran ICMP failure-recovery tests, and performed dependency-ordered resource teardown.</span>
+                </div>
+              </div>
+              <div class="experience-anim-el flex flex-wrap gap-2 mb-5 max-w-xl">
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">AWS
+                  VPC</span>
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">EC2</span>
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">VPC
+                  Peering</span>
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">SSH
+                  ProxyJump</span>
+                <span
+                  class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">Amazon
+                  Linux 2023</span>
+              </div>
+              <div class="experience-anim-el">
+                <button
+                  class="dynamic-glass-inset text-primary font-semibold px-6 py-2.5 rounded-lg transition-all active:scale-95 text-sm hover:text-tertiary cursor-pointer"
+                  onclick="window.open('https://github.com/VG-Jawadwar/AWS-VPC-PEERING-PROJECT-EWB-COURSES/blob/main/Vaibhav_Jawadwar_AWS_VPC_Peering_Report.pdf')">
+                  View Project
+                </button>
+              </div>
+            </div>
+
+            <!-- Slide 1 Content: Dream Webies Pvt. Ltd -->
+            <div
+              class="experience-content absolute inset-0 w-full h-full flex flex-col justify-center px-12 lg:px-16 py-6 overflow-y-auto hide-scrollbar opacity-0 pointer-events-none"
+              data-index="1">
+              <span
+                class="experience-anim-el font-mono text-sm text-tertiary font-bold uppercase tracking-widest mb-1.5 block">Jun
                 2024 - Jul 2024</span>
-              <h2 class="experience-anim-el text-4xl lg:text-5xl font-headline font-bold text-on-surface mb-2">Dream
+              <h2 class="experience-anim-el text-3xl lg:text-4xl font-headline font-bold text-on-surface mb-1.5">Dream
                 Webies Pvt. Ltd</h2>
-              <h3 class="experience-anim-el text-xl font-headline font-semibold text-primary mb-6">Flutter Development
-                Intern</h3>
-              <p class="experience-anim-el text-on-surface-variant text-md mb-6 leading-relaxed max-w-xl">
+              <h3 class="experience-anim-el text-lg lg:text-xl font-headline font-semibold text-tertiary mb-4">Flutter
+                Development Intern</h3>
+              <p class="experience-anim-el text-on-surface-variant text-sm lg:text-base mb-4 leading-relaxed max-w-xl">
                 Finished a Flutter Development Training and lnternship course at Dream Webies Pvt. Ltd., working in
                 cross platform mobile app development.
               </p>
-              <div class="experience-anim-el space-y-3 mb-8 max-w-xl">
+              <div class="experience-anim-el space-y-2.5 mb-5 max-w-xl">
                 <div class="flex gap-3 items-start">
-                  <span class="material-symbols-outlined text-tertiary text-md mt-1">check_circle</span>
+                  <span class="material-symbols-outlined text-tertiary text-md mt-0.5">check_circle</span>
                   <span class="text-on-surface-variant text-sm">Developed responsive cross-platform mobile application
                     interfaces using Flutter and Dart, following reusable widget-based architecture and Material Design
                     principles.</span>
                 </div>
                 <div class="flex gap-3 items-start">
-                  <span class="material-symbols-outlined text-tertiary text-md mt-1">check_circle</span>
+                  <span class="material-symbols-outlined text-tertiary text-md mt-0.5">check_circle</span>
                   <span class="text-on-surface-variant text-sm">Integrated REST APIs, managed local data persistence,
                     and optimized application performance to deliver a smooth and responsive user experience.</span>
                 </div>
                 <div class="flex gap-3 items-start">
-                  <span class="material-symbols-outlined text-tertiary text-md mt-1">check_circle</span>
+                  <span class="material-symbols-outlined text-tertiary text-md mt-0.5">check_circle</span>
                   <span class="text-on-surface-variant text-sm">Collaborated with the development team to debug issues,
                     implement new features, and test applications across multiple Android devices before
                     deployment.</span>
                 </div>
               </div>
-              <div class="experience-anim-el flex flex-wrap gap-2 mb-8 max-w-xl">
+              <div class="experience-anim-el flex flex-wrap gap-2 mb-5 max-w-xl">
                 <span
                   class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">Flutter</span>
                 <span
@@ -816,41 +978,41 @@
               </div>
               <div class="experience-anim-el">
                 <button
-                  class="dynamic-glass-inset text-primary font-semibold px-6 py-2.5 rounded-lg transition-all active:scale-95 text-sm hover:text-tertiary"
+                  class="dynamic-glass-inset text-tertiary font-semibold px-6 py-2.5 rounded-lg transition-all active:scale-95 text-sm hover:text-primary cursor-pointer"
                   onclick="window.open('https://github.com/VG-Jawadwar/JobConnect')">
                   View Project
                 </button>
               </div>
             </div>
 
-            <!-- Slide 1 Content -->
+            <!-- Slide 2 Content: GrowIntern -->
             <div
-              class="experience-content absolute inset-0 w-full h-full flex flex-col justify-center px-16 py-12 overflow-y-auto hide-scrollbar opacity-0 pointer-events-none"
-              data-index="1">
+              class="experience-content absolute inset-0 w-full h-full flex flex-col justify-center px-12 lg:px-16 py-6 overflow-y-auto hide-scrollbar opacity-0 pointer-events-none"
+              data-index="2">
               <span
-                class="experience-anim-el font-mono text-sm text-tertiary font-bold uppercase tracking-widest mb-2 block">Jun
+                class="experience-anim-el font-mono text-sm text-primary font-bold uppercase tracking-widest mb-1.5 block">Jun
                 2024 - Jul 2024</span>
-              <h2 class="experience-anim-el text-4xl lg:text-5xl font-headline font-bold text-on-surface mb-2">
+              <h2 class="experience-anim-el text-3xl lg:text-4xl font-headline font-bold text-on-surface mb-1.5">
                 GrowIntern</h2>
-              <h3 class="experience-anim-el text-xl font-headline font-semibold text-tertiary mb-6">Java Development
-                Intern</h3>
-              <p class="experience-anim-el text-on-surface-variant text-md mb-6 leading-relaxed max-w-xl">
+              <h3 class="experience-anim-el text-lg lg:text-xl font-headline font-semibold text-primary mb-4">Java
+                Development Intern</h3>
+              <p class="experience-anim-el text-on-surface-variant text-sm lg:text-base mb-4 leading-relaxed max-w-xl">
                 Designed and developed Java applications using Core Java and Object-Oriented Programming (OOP) concepts,
                 focusing on clean, modular, and maintainable code.
               </p>
-              <div class="experience-anim-el space-y-3 mb-8 max-w-xl">
+              <div class="experience-anim-el space-y-2.5 mb-5 max-w-xl">
                 <div class="flex gap-3 items-start">
-                  <span class="material-symbols-outlined text-tertiary text-md mt-1">check_circle</span>
+                  <span class="material-symbols-outlined text-tertiary text-md mt-0.5">check_circle</span>
                   <span class="text-on-surface-variant text-sm">While on internship at Growintern l have developed
                     interactive GUl applications using Java Swing and AWT.</span>
                 </div>
                 <div class="flex gap-3 items-start">
-                  <span class="material-symbols-outlined text-tertiary text-md mt-1">check_circle</span>
+                  <span class="material-symbols-outlined text-tertiary text-md mt-0.5">check_circle</span>
                   <span class="text-on-surface-variant text-sm">I have created a Quiz Application in which the quiz is
                     composed of timer-based questions, a scoring system, and an easy-to-use GUl.</span>
                 </div>
               </div>
-              <div class="experience-anim-el flex flex-wrap gap-2 mb-8 max-w-xl">
+              <div class="experience-anim-el flex flex-wrap gap-2 mb-5 max-w-xl">
                 <span
                   class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">Java</span>
                 <span
@@ -860,55 +1022,12 @@
               </div>
               <div class="experience-anim-el">
                 <button
-                  class="dynamic-glass-inset text-tertiary font-semibold px-6 py-2.5 rounded-lg transition-all active:scale-95 text-sm hover:text-primary"
+                  class="dynamic-glass-inset text-primary font-semibold px-6 py-2.5 rounded-lg transition-all active:scale-95 text-sm hover:text-tertiary cursor-pointer"
                   onclick="window.open('https://github.com/VG-Jawadwar/GrowIntern')">
                   View Innovations
                 </button>
               </div>
             </div>
-
-            <!-- Slide 2 Content -->
-            <!-- <div
-              class="experience-content absolute inset-0 w-full h-full flex flex-col justify-center px-16 py-12 overflow-y-auto hide-scrollbar opacity-0 pointer-events-none"
-              data-index="2">
-              <span
-                class="experience-anim-el font-mono text-sm text-secondary font-bold uppercase tracking-widest mb-2 block">Sep
-                2021 - May 2022</span>
-              <h2 class="experience-anim-el text-4xl lg:text-5xl font-headline font-bold text-on-surface mb-2">
-                University Applied Sciences Lab</h2>
-              <h3 class="experience-anim-el text-xl font-headline font-semibold text-secondary mb-6">Research Assistant
-              </h3>
-              <p class="experience-anim-el text-on-surface-variant text-md mb-6 leading-relaxed max-w-xl">
-                Collaborated on ML statistical projects and co-authored papers on urban routing models.
-              </p>
-              <div class="experience-anim-el space-y-3 mb-8 max-w-xl">
-                <div class="flex gap-3 items-start">
-                  <span class="material-symbols-outlined text-tertiary text-md mt-1">check_circle</span>
-                  <span class="text-on-surface-variant text-sm">Assisted in data collection and preprocessing for
-                    machine learning models analyzing urban traffic patterns.</span>
-                </div>
-                <div class="flex gap-3 items-start">
-                  <span class="material-symbols-outlined text-tertiary text-md mt-1">check_circle</span>
-                  <span class="text-on-surface-variant text-sm">Co-authored a technical paper presented at a regional
-                    computing symposium, detailing methodology and statistical findings.</span>
-                </div>
-              </div>
-              <div class="experience-anim-el flex flex-wrap gap-2 mb-8 max-w-xl">
-                <span
-                  class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">Python</span>
-                <span
-                  class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">Pandas</span>
-                <span
-                  class="px-3 py-1 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/10 border border-black/10 dark:border-white/20 text-on-surface">LaTeX</span>
-              </div>
-              <div class="experience-anim-el">
-                <button
-                  class="dynamic-glass-inset text-secondary font-semibold px-6 py-2.5 rounded-lg transition-all active:scale-95 text-sm hover:text-primary"
-                  onclick="window.open('https://github.com/VG-Jawadwar')">
-                  Read Publication
-                </button>
-              </div>
-            </div> -->
 
           </div>
         </div>
@@ -927,12 +1046,88 @@
       <!-- Mobile Layout (visible only on mobile md:hidden) -->
       <div id="experience-mobile-container" class="md:hidden w-full flex flex-col gap-12 px-4 py-8">
 
-        <!-- Mobile Card 0: Dream Webies Pvt. Ltd -->
+        <!-- Mobile Card 0: EWB Edutech Private Limited -->
         <div class="mobile-experience-card dynamic-glass rounded-2xl p-6 flex flex-col gap-6" data-index="0">
           <div class="flex flex-col items-center">
             <!-- Company Logo -->
             <div
               class="w-16 h-16 rounded-xl dynamic-glass-inset flex items-center justify-center mb-4 text-primary border border-white/10">
+              <span class="material-symbols-outlined text-3xl">cloud</span>
+            </div>
+            <div class="flex gap-4 w-full justify-center">
+              <!-- Company Image -->
+              <div
+                class="w-[45%] aspect-[16/10] rounded-xl dynamic-glass-inset border border-white/10 flex items-center justify-center relative overflow-hidden">
+                <img src="assets/EWB_Certificate.png" alt="EWB Edutech AWS Internship Certificate"
+                  class="w-full h-full object-contain relative z-10">
+              </div>
+              <!-- Company Video -->
+              <div
+                class="w-[45%] aspect-[16/10] rounded-xl dynamic-glass-inset border border-white/10 flex flex-col items-center justify-center relative overflow-hidden p-2 text-center">
+                <div class="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-tertiary/5"></div>
+                <span class="material-symbols-outlined text-xl text-on-surface-variant/40 mb-0.5">videocam_off</span>
+                <span class="text-[10px] font-headline font-semibold text-on-surface-variant/70">Video Coming
+                  Soon</span>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-mono text-xs text-primary font-bold uppercase tracking-widest mb-1 block">Oct 2026</span>
+            <h2 class="text-2xl font-headline font-bold text-on-surface mb-1">EWB Edutech Private Limited</h2>
+            <h3 class="text-lg font-headline font-semibold text-primary mb-4">AWS Developer Intern</h3>
+            <p class="text-on-surface-variant text-sm mb-4 leading-relaxed">
+              Completed an AWS internship in <span class="font-mono text-on-surface">ap-south-1</span>, architecting
+              isolated multi-VPC cloud networks and securing private Linux compute infrastructure.
+            </p>
+            <div class="space-y-2 mb-6">
+              <div class="flex gap-2 items-start">
+                <span class="material-symbols-outlined text-tertiary text-sm mt-1">check_circle</span>
+                <span class="text-on-surface-variant text-xs">Architected a multi-VPC network with non-overlapping IPv4
+                  CIDRs, connecting private subnets via active VPC Peering and custom route tables.</span>
+              </div>
+              <div class="flex gap-2 items-start">
+                <span class="material-symbols-outlined text-tertiary text-sm mt-1">check_circle</span>
+                <span class="text-on-surface-variant text-xs">Secured private Amazon Linux 2023 EC2 instances with
+                  least-privilege Security Groups and administered hosts via a Bastion Host using SSH ProxyJump.</span>
+              </div>
+              <div class="flex gap-2 items-start">
+                <span class="material-symbols-outlined text-tertiary text-sm mt-1">check_circle</span>
+                <span class="text-on-surface-variant text-xs">Validated bidirectional connectivity with 0% packet loss,
+                  ran ICMP failure-recovery tests, and performed dependency-ordered resource teardown.</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-1.5 mb-6">
+              <span
+                class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/5 dark:bg-white/10 border border-black/5 dark:border-white/25 text-on-surface">AWS
+                VPC</span>
+              <span
+                class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/5 dark:bg-white/10 border border-black/5 dark:border-white/25 text-on-surface">EC2</span>
+              <span
+                class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/5 dark:bg-white/10 border border-black/5 dark:border-white/25 text-on-surface">VPC
+                Peering</span>
+              <span
+                class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/5 dark:bg-white/10 border border-black/5 dark:border-white/25 text-on-surface">SSH
+                ProxyJump</span>
+              <span
+                class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/5 dark:bg-white/10 border border-black/5 dark:border-white/25 text-on-surface">Amazon
+                Linux 2023</span>
+            </div>
+            <div>
+              <button
+                class="dynamic-glass-inset text-primary font-semibold px-4 py-2 rounded-lg transition-all active:scale-95 text-xs w-full text-center hover:text-tertiary cursor-pointer"
+                onclick="window.open('assets/EWB_Certificate_Vaibhav_Gangadhar_Jawadwar_EWB-INT-2026-1949.pdf', '_blank')">
+                View Certificate
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Card 1: Dream Webies Pvt. Ltd -->
+        <div class="mobile-experience-card dynamic-glass rounded-2xl p-6 flex flex-col gap-6" data-index="1">
+          <div class="flex flex-col items-center">
+            <!-- Company Logo -->
+            <div
+              class="w-16 h-16 rounded-xl dynamic-glass-inset flex items-center justify-center mb-4 text-tertiary border border-white/10">
               <span class="material-symbols-outlined text-3xl">business</span>
             </div>
             <div class="flex gap-4 w-full justify-center">
@@ -953,10 +1148,10 @@
             </div>
           </div>
           <div class="flex flex-col">
-            <span class="font-mono text-xs text-primary font-bold uppercase tracking-widest mb-1 block">Jun 2024 - Jul
+            <span class="font-mono text-xs text-tertiary font-bold uppercase tracking-widest mb-1 block">Jun 2024 - Jul
               2024</span>
             <h2 class="text-2xl font-headline font-bold text-on-surface mb-1">Dream Webies Pvt. Ltd</h2>
-            <h3 class="text-lg font-headline font-semibold text-primary mb-4">Flutter Development Intern</h3>
+            <h3 class="text-lg font-headline font-semibold text-tertiary mb-4">Flutter Development Intern</h3>
             <p class="text-on-surface-variant text-sm mb-4 leading-relaxed">
               Finished a Flutter Development Training and lnternship course at Dream Webies Pvt. Ltd., working in cross
               platform mobile app development.
@@ -993,7 +1188,7 @@
             </div>
             <div>
               <button
-                class="dynamic-glass-inset text-primary font-semibold px-4 py-2 rounded-lg transition-all active:scale-95 text-xs w-full text-center hover:text-tertiary cursor-pointer"
+                class="dynamic-glass-inset text-tertiary font-semibold px-4 py-2 rounded-lg transition-all active:scale-95 text-xs w-full text-center hover:text-primary cursor-pointer"
                 onclick="window.open('https://github.com/VG-Jawadwar/JobConnect')">
                 View Project
               </button>
@@ -1001,12 +1196,12 @@
           </div>
         </div>
 
-        <!-- Mobile Card 1: GrowIntern -->
-        <div class="mobile-experience-card dynamic-glass rounded-2xl p-6 flex flex-col gap-6" data-index="1">
+        <!-- Mobile Card 2: GrowIntern -->
+        <div class="mobile-experience-card dynamic-glass rounded-2xl p-6 flex flex-col gap-6" data-index="2">
           <div class="flex flex-col items-center">
             <!-- Company Logo -->
             <div
-              class="w-16 h-16 rounded-xl dynamic-glass-inset flex items-center justify-center mb-4 text-tertiary border border-white/10">
+              class="w-16 h-16 rounded-xl dynamic-glass-inset flex items-center justify-center mb-4 text-primary border border-white/10">
               <span class="material-symbols-outlined text-3xl">public</span>
             </div>
             <div class="flex gap-4 w-full justify-center">
@@ -1024,13 +1219,14 @@
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                   referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               </div>
+
             </div>
           </div>
           <div class="flex flex-col">
-            <span class="font-mono text-xs text-tertiary font-bold uppercase tracking-widest mb-1 block">Jun 2024 - Jul
+            <span class="font-mono text-xs text-primary font-bold uppercase tracking-widest mb-1 block">Jun 2024 - Jul
               2024</span>
             <h2 class="text-2xl font-headline font-bold text-on-surface mb-1">GrowIntern</h2>
-            <h3 class="text-lg font-headline font-semibold text-tertiary mb-4">Java Development Intern</h3>
+            <h3 class="text-lg font-headline font-semibold text-primary mb-4">Java Development Intern</h3>
             <p class="text-on-surface-variant text-sm mb-4 leading-relaxed">
               Designed and developed Java applications using Core Java and Object-Oriented Programming (OOP) concepts,
               focusing on clean, modular, and maintainable code.
@@ -1057,78 +1253,13 @@
             </div>
             <div>
               <button
-                class="dynamic-glass-inset text-tertiary font-semibold px-4 py-2 rounded-lg transition-all active:scale-95 text-xs w-full text-center hover:text-primary cursor-pointer"
+                class="dynamic-glass-inset text-primary font-semibold px-4 py-2 rounded-lg transition-all active:scale-95 text-xs w-full text-center hover:text-tertiary cursor-pointer"
                 onclick="window.open('https://github.com/VG-Jawadwar/GrowIntern')">
                 View Innovations
               </button>
             </div>
           </div>
         </div>
-
-        <!-- Slide 2 Mobile -->
-        <!-- <div class="mobile-experience-card dynamic-glass rounded-2xl p-6 flex flex-col gap-6" data-index="2">
-          <div class="flex flex-col items-center"> -->
-        <!-- Company Logo -->
-        <!-- <div
-              class="w-16 h-16 rounded-xl dynamic-glass-inset flex items-center justify-center mb-4 text-secondary border border-white/10">
-              <span class="material-symbols-outlined text-3xl">school</span>
-            </div>
-            <div class="flex gap-4 w-full justify-center"> -->
-        <!-- Company Image -->
-        <!-- <div
-                class="w-[45%] aspect-[16/10] rounded-xl dynamic-glass-inset border border-white/10 flex items-center justify-center relative overflow-hidden">
-                <div class="absolute inset-0 bg-gradient-to-tr from-secondary/10 to-transparent"></div>
-                <span class="material-symbols-outlined text-2xl text-secondary/40">image</span>
-              </div> -->
-        <!-- Company Video -->
-        <!-- <div
-                class="w-[45%] aspect-[16/10] rounded-xl dynamic-glass-inset border border-white/10 flex items-center justify-center relative overflow-hidden">
-                <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent"></div>
-                <span class="material-symbols-outlined text-2xl text-primary/40">play_circle</span>
-              </div>
-            </div>
-          </div>
-          <div class="flex flex-col">
-            <span
-              class="experience-anim-el font-mono text-xs text-secondary font-bold uppercase tracking-widest mb-1 block">Sep
-              2021 - May 2022</span>
-            <h2 class="experience-anim-el text-2xl font-headline font-bold text-on-surface mb-1">University Applied
-              Sciences Lab</h2>
-            <h3 class="experience-anim-el text-lg font-headline font-semibold text-secondary mb-4">Research Assistant
-            </h3>
-            <p class="experience-anim-el text-on-surface-variant text-sm mb-4 leading-relaxed">
-              Collaborated on ML statistical projects and co-authored papers on urban routing models.
-            </p>
-            <div class="experience-anim-el space-y-2 mb-6">
-              <div class="flex gap-2 items-start">
-                <span class="material-symbols-outlined text-tertiary text-sm mt-1">check_circle</span>
-                <span class="text-on-surface-variant text-xs">Assisted in data collection and preprocessing for machine
-                  learning models analyzing urban traffic patterns.</span>
-              </div>
-              <div class="flex gap-2 items-start">
-                <span class="material-symbols-outlined text-tertiary text-sm mt-1">check_circle</span>
-                <span class="text-on-surface-variant text-xs">Co-authored a technical paper presented at a regional
-                  computing symposium, detailing methodology and statistical findings.</span>
-              </div>
-            </div>
-            <div class="experience-anim-el flex flex-wrap gap-1.5 mb-6">
-              <span
-                class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/5 dark:bg-white/10 border border-black/5 dark:border-white/25 text-on-surface">Python</span>
-              <span
-                class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/5 dark:bg-white/10 border border-black/5 dark:border-white/25 text-on-surface">Pandas</span>
-              <span
-                class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-black/5 dark:bg-white/10 border border-black/5 dark:border-white/25 text-on-surface">LaTeX</span>
-            </div>
-            <div class="experience-anim-el">
-              <button
-                class="dynamic-glass-inset text-secondary font-semibold px-4 py-2 rounded-lg transition-all active:scale-95 text-xs w-full text-center"
-                onclick="window.open('https://github.com/VG-Jawadwar')">
-                Read Publication
-              </button>
-            </div>
-          </div>
-        </div> -->
-
 
       </div>
 

@@ -239,7 +239,7 @@ function getNavLabel(sectionId) {
     home: "welcome",
     projects: "vault",
     skills: "sphere",
-    experience: "experience",
+    experience: "internships",
     education: "education",
     terminal: "contact"
   };
@@ -314,7 +314,7 @@ function filterSkills(category) {
 
 // ================= RESUME DOWNLOAD & CONTACT HANDLERS =================
 function downloadResume() {
-  const resumeUrl = "https://drive.google.com/uc?export=download&id=1EmPjEUCR0P6AtE-Lq6k2nMcLtOkikdHf";
+  const resumeUrl = "https://drive.google.com/uc?export=download&id=1Rrr59nFIjP3XMlM2hZs_Bm8uCyYIBFzz";
   window.open(resumeUrl, "_blank");
 }
 
@@ -1013,6 +1013,29 @@ function initMobileExperienceObserver() {
   }, { threshold: 0.1 });
 
   mobileCards.forEach(card => observer.observe(card));
+}
+
+function playInternshipVideo(container, videoId) {
+  if (!container || !videoId) return;
+  const host = window.location.hostname;
+  const isLocalIpOrFile = window.location.protocol === "file:" || host === "127.0.0.1" || host === "0.0.0.0";
+
+  // YouTube embed rejects raw IP origins (e.g. 127.0.0.1) and file:// with "This video is unavailable".
+  if (isLocalIpOrFile) {
+    window.open(`https://www.youtube.com/watch?v=${videoId}`, "_blank", "noopener,noreferrer");
+    return;
+  }
+
+  const iframe = document.createElement("iframe");
+  iframe.className = "w-full h-full relative z-10 border-0";
+  iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0`;
+  iframe.title = "YouTube video player";
+  iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+  iframe.allowFullscreen = true;
+
+  container.innerHTML = "";
+  container.appendChild(iframe);
 }
 
 window.addEventListener("DOMContentLoaded", () => {

@@ -11,7 +11,7 @@
 </p>
 
 [🌐 View Live Portfolio](https://vaibhavjawadwar.vercel.app) • 
-[📄 Download Resume](https://drive.google.com/uc?export=download&id=1EmPjEUCR0P6AtE-Lq6k2nMcLtOkikdHf) • 
+[📄 Download Resume](https://drive.google.com/uc?export=download&id=1Rrr59nFIjP3XMlM2hZs_Bm8uCyYIBFzz) • 
 [📬 Contact Me](mailto:vaibhavjawadwar5@gmail.com)
 
 ---
